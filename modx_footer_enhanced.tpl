@@ -5,7 +5,7 @@
                 <div class="col-xs-12 col-md-3">
                     <div class="widget">
                         <a href="[[++site_url]]" aria-label="[[++site_name]] home">
-                            <img src="[[pthumb? &input=`[[++assets_url]]images/logo.png` &options=`w=120&zc=0`]]" alt="[[++site_name]] logo" />
+                            <img src="[[!Thumb3x? &input=`[[++assets_url]]images/logo.png` &options=`w=120&zc=0`]]" alt="[[++site_name]] logo" />
                         </a>
                         <br /><br />
                         <p>[[#1.longtitle]]<br />[[#1.description]]</p>
