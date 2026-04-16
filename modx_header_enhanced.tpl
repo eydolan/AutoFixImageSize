@@ -9,7 +9,7 @@
     <meta name="bingbot" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
     <meta name="author" content="[[++site_name]]" />
     <meta name="generator" content="MODX" />
-    <meta name="msapplication-TileImage" content="[[pthumb? &input=`[[++assets_url]]images/logoequalalpha.png` &options=`w=270&zc=0`]]" />
+    <meta name="msapplication-TileImage" content="[[!Thumb3x? &input=`[[++assets_url]]images/logoequalalpha.png` &options=`w=270&zc=0`]]" />
     <meta name="description" content="[[*description:default=`[[*introtext]]`:stripTags:ellipsis=`160`]]" />
 
     <meta property="og:locale" content="en_US" />
@@ -21,7 +21,7 @@
     <meta property="article:section" content="core-feature" />
     <meta property="article:published_time" content="[[*publishedon:strtotime:date=`%Y-%m-%dT%H:%M:%S%z`]]" />
     <meta property="article:modified_time" content="[[*editedon:default=`[[*publishedon]]`:strtotime:date=`%Y-%m-%dT%H:%M:%S%z`]]" />
-    <meta property="og:image" content="[[pthumb? &input=`[[++assets_url]]images/logoequalalpha.png` &options=`w=1200&h=630&zc=1`]]" />
+    <meta property="og:image" content="[[!Thumb3x? &input=`[[++assets_url]]images/logoequalalpha.png` &options=`w=1200&h=630&zc=1`]]" />
     <meta property="og:image:alt" content="[[++site_name]] logo" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -29,7 +29,7 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="[[*longtitle:default=`[[*pagetitle]]`]] | [[++site_name]]" />
     <meta name="twitter:description" content="[[*description:default=`[[*introtext]]`:stripTags:ellipsis=`200`]]" />
-    <meta name="twitter:image" content="[[pthumb? &input=`[[++assets_url]]images/logoequalalpha.png` &options=`w=1200&h=630&zc=1`]]" />
+    <meta name="twitter:image" content="[[!Thumb3x? &input=`[[++assets_url]]images/logoequalalpha.png` &options=`w=1200&h=630&zc=1`]]" />
 
     <title>[[*longtitle:default=`[[*pagetitle]]`]] | [[++site_name]]</title>
     <link rel="canonical" href="[[~[[*id]]? &scheme=`full`]]" />
@@ -43,7 +43,7 @@
       "@type": "Organization",
       "name": "[[++site_name]]",
       "url": "[[++site_url]]",
-      "logo": "[[pthumb? &input=`[[++assets_url]]images/logoequalalpha.png` &options=`w=512&h=512&zc=1`]]"
+      "logo": "[[!Thumb3x? &input=`[[++assets_url]]images/logoequalalpha.png` &options=`w=512&h=512&zc=1`]]"
     }
     </script>
     <script type="application/ld+json">
@@ -86,9 +86,9 @@
     <link rel="stylesheet" href="/site_content/css/featherlight.css" type="text/css" />
     <link rel="stylesheet" href="/site_content/css/owl.carousel.css" type="text/css" />
 
-    <link rel="icon" href="[[pthumb? &input=`[[++assets_url]]images/logoequalalpha.png` &options=`w=32&zc=0`]]" sizes="32x32" />
-    <link rel="icon" href="[[pthumb? &input=`[[++assets_url]]images/logoequalalpha.png` &options=`w=192&zc=0`]]" sizes="192x192" />
-    <link rel="apple-touch-icon-precomposed" href="[[pthumb? &input=`[[++assets_url]]images/logoequalalpha.png` &options=`w=180&zc=0`]]" />
+    <link rel="icon" href="[[!Thumb3x? &input=`[[++assets_url]]images/logoequalalpha.png` &options=`w=32&zc=0`]]" sizes="32x32" />
+    <link rel="icon" href="[[!Thumb3x? &input=`[[++assets_url]]images/logoequalalpha.png` &options=`w=192&zc=0`]]" sizes="192x192" />
+    <link rel="apple-touch-icon-precomposed" href="[[!Thumb3x? &input=`[[++assets_url]]images/logoequalalpha.png` &options=`w=180&zc=0`]]" />
 </head>
 <body>
     <div class="boxed-container">
@@ -104,7 +104,7 @@
                 <div class="container">
                     <div class="header__logo">
                         <a href="[[~[[++site_start]]]]">
-                            <img src="[[pthumb? &input=`[[++assets_url]]images/logo.png` &options=`w=120&zc=0`]]" alt="[[++site_name]]" class="img-fluid" />
+                            <img src="[[!Thumb3x? &input=`[[++assets_url]]images/logo.png` &options=`w=120&zc=0`]]" alt="[[++site_name]]" class="img-fluid" />
                         </a>
                     </div>
                     <button class="btn btn-primary header__navbar-toggler hidden-lg-up" type="button" data-toggle="collapse" data-target="#structurepress-main-navigation">
